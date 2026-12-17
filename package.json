@@ -1,6 +1,6 @@
 {
   "name": "@reachfive/fake-smtp-server",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Fake SMTP Server for email testing",
   "author": "ReachFive",
   "license": "MIT",
