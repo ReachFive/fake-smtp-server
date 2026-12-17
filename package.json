@@ -62,6 +62,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "prepublishOnly": "npm run build",
-    "docker:build": "docker build -t reachfive/fake-smtp-server ."
+    "docker:build": "docker build -t reachfive/fake-smtp-server .",
+    "smoke": "node scripts/smoke.js",
+    "smoke:package": "sh scripts/smoke-package.sh"
   }
 }
