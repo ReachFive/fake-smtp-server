@@ -37,6 +37,10 @@ npm run docker:build # docker build -t reachfive/fake-smtp-server .
 
 There are no tests in this repo — neither backend nor frontend. There is no `npm test` script.
 
+## Release
+
+Releases are published to npm only, by `.github/workflows/deploy-release.yml` when a `v*` tag is pushed. See `RELEASE.md`.
+
 ## Docker / deploy
 
 Two Dockerfiles exist and differ:
