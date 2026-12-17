@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.9.1
+
+Dependency updates only. No change to the CLI, the HTTP API or the web UI.
+
+### Security
+
+- `mailparser` 3.9.23 -> 3.14.1 and `smtp-server` 3.19.9 -> 3.21.3, which bring
+  `nodemailer` 10.3.1 and clear its 12 advisories (SMTP command injection,
+  header injection, and others).
+- `moment` 2.30.1 -> 2.31.0.
+- Transitive: `body-parser` 2.4.0, `proxy-addr` 2.0.8, `brace-expansion`
+  1.1.21, `source-map-js` 1.2.2.
+- Build-time only: `vite` 8.2.2 -> 8.4.4.
+
+`npm audit` goes from 12 advisories to 2 moderate ones: `glob` 7.2.3, pulled in
+by `cli`. `cli` only loads `glob` when its `glob` option is enabled, which
+`index.js` does not do, so the vulnerable code never runs.
+
 ## 0.9.0
 
 First release since 0.8.0 (December 2018). Published as
