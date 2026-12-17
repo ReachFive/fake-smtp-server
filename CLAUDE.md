@@ -33,11 +33,9 @@ npm run build        # compile React app into build/
 npm run preview      # serve the built build/ dir locally
 node index.js        # run the actual SMTP + HTTP backend (SMTP :1025, HTTP :1080)
 npm run docker:build # docker build -t reachfive/fake-smtp-server .
-npm run smoke        # start index.js and check SMTP, the HTTP API, the UI and the CLI flags (needs a build)
-npm run smoke:package # same checks against the packed tarball installed in an empty project
 ```
 
-There are no unit tests and no `npm test` script. `scripts/smoke.js` is the only automated check: it starts the server on ports 2525/2580 and drives it with `nodemailer` (a dependency of `mailparser`).
+There are no tests in this repo — neither backend nor frontend. There is no `npm test` script.
 
 ## Release
 

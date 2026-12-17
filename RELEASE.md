@@ -24,7 +24,7 @@
     ```
 
    The [Deploy Release](.github/workflows/deploy-release.yml) workflow runs on the tag. It checks that the tag matches
-   `package.json`, builds, runs `npm run smoke:package`, then publishes
+   `package.json`, builds, then publishes
    [`@reachfive/fake-smtp-server`](https://www.npmjs.com/package/@reachfive/fake-smtp-server) to npm. If it fails,
    nothing is published: fix the problem, delete the release and the tag, and start this step again.
 
